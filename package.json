@@ -6,8 +6,8 @@
   "author": "Yoshihide Shiono <shiono.yoshihide@gmail.com>",
   "main": "app/background.js",
   "scripts": {
-    "dev": "nextron",
-    "build": "nextron build",
+    "dev": "node init && nextron",
+    "build": "node init && nextron build",
     "postinstall": "electron-builder install-app-deps"
   },
   "dependencies": {
@@ -19,7 +19,7 @@
     "ffmpeg-static": "^4.4.0",
     "socket.io": "1.0",
     "socket.io-client": "1.0",
-    "qrcode" : "^1.5.0"
+    "qrcode": "^1.5.0"
   },
   "devDependencies": {
     "@babel/core": "^7.15.5",
